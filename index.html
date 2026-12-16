@@ -2,7 +2,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.googleusercontent.com;img-src data:;base-uri 'none';form-action 'none'">
 <title>만두협의 · 협의록</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#193447;background:#eef3f6;font:15px/1.6 'Malgun Gothic',sans-serif;word-break:keep-all}header,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header{background:#103349;color:white;padding:16px 5%;gap:20px}header b{font-size:22px}header span{margin-right:auto;font-size:13px;color:#b8d6dc}button,.btn,select,input,textarea{color:inherit;font:inherit;border:1px solid #cbd9df;border-radius:9px;background:white;padding:10px 13px}button,.btn{font-weight:600;cursor:pointer;color:#183e50}button:hover,.btn:hover{border-color:#009a86}button:disabled{opacity:.45;cursor:default}.primary{background:#097768;color:white;border-color:#097768}main{max-width:1300px;width:94%;margin:24px auto}section.panel,aside>div,dialog{background:white;padding:22px;border:1px solid #dce5ea;border-radius:15px}#gate{max-width:440px;margin:10vh auto}h1,h2,h3,p{margin:0 0 10px}h2{font-size:18px}small,.hint{color:#547080;font-size:14px}input,textarea,select{width:100%;min-width:0;margin:6px 0 12px}#layout{display:grid;grid-template-columns:minmax(0,1fr) 335px;gap:22px;margin-top:20px;align-items:start}aside>div{margin-bottom:15px}aside{min-width:0}#paper{background:white;box-shadow:0 6px 25px #173a4a0c;padding:7%;font-size:15px;color:#162937;overflow-wrap:anywhere;overflow:auto}#paper h1{text-align:center;font-size:25px;margin:10px 0 22px}#paper h2{font-size:17px;margin:20px 0 8px}#paper table{width:100%;border-collapse:collapse;margin:8px 0}#paper td,#paper th{border:1px solid #738796;padding:7px;vertical-align:middle}#paper th{background:#eff4f6}#paper tr,#paper [data-decision]{break-inside:avoid}#paper [data-decision]{border-left:3px solid #048373;padding-left:9px}#paper [data-attendance],#paper [data-agreement]{text-align:center;min-width:80px;height:54px}#paper [data-attendance]:empty:after,#paper [data-agreement]:empty:after{content:'서명';color:#82959c}#paper svg{width:110px;max-width:100%;display:block;margin:auto}#paper [contenteditable]:hover{outline:2px solid #73c9b6;cursor:text}#paper [contenteditable]:focus{outline:2px solid teal}#paper [contenteditable]{white-space:pre-wrap}#msg{background:#fff0da;color:#773b0d;padding:12px;border-radius:10px;position:sticky;top:0;z-index:5;overflow-wrap:anywhere}#msg:empty,[hidden]{display:none!important}nav{margin:12px 0}.fill{width:100%;margin-top:8px}dialog{width:min(92vw,830px);max-height:90vh;color:#183e50}dialog::backdrop{background:#142e4088}textarea{height:50vh;font:14px/1.6 monospace}canvas{width:100%;background:#f3f7fa;touch-action:none;border:1px dashed #94aab6;border-radius:10px;margin:10px 0}.item{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid #e0e8ed;overflow-wrap:anywhere}.item span{white-space:pre-line}.item input{width:20px;height:20px;flex:none;margin:2px;accent-color:#087364}summary{cursor:pointer}#state{color:#087364;font-weight:600}.tag{display:inline-block;padding:4px 10px;border-radius:8px;background:#e4f4ee;color:#086858}#list button{white-space:normal;text-align:left}
+*{box-sizing:border-box}body{margin:0;color:#193447;background:#eef3f6;font:15px/1.6 'Malgun Gothic',sans-serif;word-break:keep-all}header,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header{background:#103349;color:white;padding:16px 5%;gap:20px}header b{font-size:22px}header span{margin-right:auto;font-size:13px;color:#b8d6dc}button,.btn,select,input,textarea{color:inherit;font:inherit;border:1px solid #cbd9df;border-radius:9px;background:white;padding:10px 13px}button,.btn{font-weight:600;cursor:pointer;color:#183e50}button:hover,.btn:hover{border-color:#009a86}button:disabled{opacity:.45;cursor:default}.primary{background:#097768;color:white;border-color:#097768}main{max-width:1300px;width:94%;margin:24px auto}section.panel,aside>div,dialog{background:white;padding:22px;border:1px solid #dce5ea;border-radius:15px}#gate{max-width:440px;margin:10vh auto}h1,h2,h3,p{margin:0 0 10px}h2{font-size:18px}small,.hint{color:#547080;font-size:14px}input,textarea,select{width:100%;min-width:0;margin:6px 0 12px}#layout{display:grid;grid-template-columns:minmax(0,1fr) 335px;gap:22px;margin-top:20px;align-items:start}aside>div{margin-bottom:15px}aside{min-width:0}#paper{background:white;box-shadow:0 6px 25px #173a4a0c;padding:7%;font-size:15px;color:#162937;overflow-wrap:anywhere;overflow:auto}#paper h1{text-align:center;font-size:25px;margin:10px 0 22px}#paper h2{font-size:17px;margin:20px 0 8px}#paper table{width:100%;border-collapse:collapse;margin:8px 0}#paper td,#paper th{border:1px solid #738796;padding:7px;vertical-align:middle}#paper th{background:#eff4f6}#paper tr,#paper [data-decision]{break-inside:avoid}#paper [data-decision]{border-left:3px solid #048373;padding-left:9px}#paper [data-attendance],#paper [data-agreement]{text-align:center;min-width:80px;height:54px}#paper [data-attendance]:empty:after,#paper [data-agreement]:empty:after{content:'서명';color:#82959c}#paper svg{width:110px;max-width:100%;display:block;margin:auto}#paper [contenteditable]:hover{outline:2px solid #73c9b6;cursor:text}#paper [contenteditable]:focus{outline:2px solid teal}#paper [contenteditable]{white-space:pre-wrap}#msg{background:#fff0da;color:#773b0d;padding:12px;border-radius:10px;position:sticky;top:0;z-index:5;overflow-wrap:anywhere}#msg:empty,[hidden]{display:none!important}nav{margin:12px 0}.fill{width:100%;margin-top:8px}dialog{width:min(92vw,830px);max-height:90vh;color:#183e50}dialog::backdrop{background:#142e4088}textarea{height:50vh;font:14px/1.6 monospace}#names{height:auto;font:inherit;line-height:1.7;resize:vertical}canvas{width:100%;background:#f3f7fa;touch-action:none;border:1px dashed #94aab6;border-radius:10px;margin:10px 0}.item{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid #e0e8ed;overflow-wrap:anywhere}.item span{white-space:pre-line}.item input{width:20px;height:20px;flex:none;margin:2px;accent-color:#087364}summary{cursor:pointer}#state{color:#087364;font-weight:600}.tag{display:inline-block;padding:4px 10px;border-radius:8px;background:#e4f4ee;color:#086858}#list button{white-space:normal;text-align:left}
 @media(max-width:900px){#layout{display:block}#paper{padding:18px;font-size:14px}aside{margin-top:15px}header{gap:9px}#paper h1{font-size:21px}}
 @page{size:A4;margin:16mm}@media print{header,#msg,nav,aside,#state,dialog,#gate{display:none!important}body,main,#layout,#paper{display:block;width:100%;max-width:none;margin:0;padding:0;box-shadow:none;overflow:visible;background:white}#paper{font-size:11pt}#paper h2{break-after:avoid}#paper [data-decision]{border:0;padding:0}*{print-color-adjust:exact}}
 </style></head><body>
@@ -99,6 +99,94 @@ function exportHtml(){
  const html=make(doc.tree,doc,false,true).innerHTML
  return '<!doctype html><html lang="ko"><meta charset="utf-8"><title>협의록</title><style>body{max-width:700px;margin:35px auto;font:16px/1.65 sans-serif}table{width:100%;border-collapse:collapse}th,td{border:1px solid #789;padding:7px}h1{text-align:center}th{background:#eef4f6}[data-attendance]:empty:after,[data-agreement]:empty:after{content:"(서명)"}</style><body>'+html+'</body></html>'
 }
+// 서명자 명단 적용: 같은 이름은 자리(직책 등)를 유지하고, 바뀐 이름은 교체, 늘거나 준 만큼 서명란을 더하거나 뺀다
+function roster(text){
+ const names=text.split(/[\n,;、，]+/).map(s=>s.trim().replace(/\s+/g,' ')).filter(Boolean)
+ guard(names.length>=1&&names.length<=50,'서명자 이름을 1~50명 입력하세요.')
+ guard(names.every(n=>n.length<=40),'이름은 40자까지 입력할 수 있습니다.')
+ const twice=names.find((n,i)=>names.indexOf(n)!==i)
+ guard(!twice,'같은 이름이 두 번 있습니다: '+twice+'. 동명이인은 이름 뒤에 부서를 붙여 구분하세요.')
+ return names
+}
+function setPeople(d,names){
+ const tree=structuredClone(d.tree),kids=n=>n.children.filter(c=>typeof c!=='string'),isCell=n=>n.tag==='td'||n.tag==='th'
+ const str=n=>typeof n==='string'?n:n.children.map(str).join(''),flat=s=>s.replace(/\s/g,''),missing=new Set()
+ const rest=names.filter(n=>!d.people.includes(n)),used=new Set(d.ids)
+ const all=d.ids.map((id,i)=>({id,old:d.people[i],name:names.includes(d.people[i])?d.people[i]:rest.shift()}))
+ let num=1;for(const name of rest){while(used.has('p'+num))num++;used.add('p'+num);all.push({id:'p'+num,name,fresh:true})}
+ const want=names.map(n=>all.find(p=>p.name===n))
+ function put(n,name){const c=n.children;if(c.length===1&&typeof c[0]!=='string'&&c[0].tag!=='br')put(c[0],name);else n.children=name?[name]:[]}
+ function part(n,a,z){n.children=n.children.map(c=>typeof c==='string'?c.replace(a,()=>z):(part(c,a,z),c))}
+ function rename(cells,a,z){
+  if(a===z)return
+  const list=cells.filter(c=>!c.attendance&&!c.agreement),same=list.find(c=>flat(str(c))===flat(a))
+  if(same)return put(same,z)
+  if(list.some(c=>flat(str(c))===flat(z)))return
+  const near=list.find(c=>str(c).includes(a));if(near)part(near,a,z);else missing.add(z)
+ }
+ function slots(kind){const out=[];(function go(n,up){if(typeof n==='string')return;if(n[kind])out.push({n,up});for(const c of n.children)go(c,[n,...up])})(tree,[]);return out}
+ for(const kind of ['attendance','agreement'])for(const {n,up} of slots(kind)){
+  const p=all.find(p=>p.id===n[kind]);if(!p.name||p.name===p.old)continue
+  if(kind==='attendance')n.name=p.name
+  const tr=up.find(x=>x.tag==='tr');if(tr)rename(kids(tr),p.old,p.name);else missing.add(p.name)
+ }
+ for(const kind of ['attendance','agreement']){
+  const found=slots(kind),ids=found.map(s=>s.n[kind])
+  if(ids.join()===want.map(p=>p.id).join())continue
+  const must=ids.length!==want.length||want.some(p=>!ids.includes(p.id))
+  const fit=repack(kind,found)
+  guard(fit||!must,'서명표 구조가 복잡해 인원을 자동으로 바꿀 수 없습니다. 인원수는 HTML 편집에서 맞춘 뒤 이름을 적용하세요.')
+ }
+ // 서명표를 한 사람 몫의 칸 묶음으로 나눈 뒤 명단 순서대로 다시 배치
+ function repack(kind,found){
+  if(found.some(s=>!isCell(s.n)||s.up[0].tag!=='tr'))return false
+  const rows=[...new Set(found.map(s=>s.up[0]))],body=found[0].up[1],table=found[0].up.find(x=>x.tag==='table')
+  if(found.some(s=>s.up[1]!==body))return false
+  const at=body.children.indexOf(rows[0]),end=body.children.indexOf(rows.at(-1)),inner=body.children.slice(at,end+1).filter(c=>typeof c!=='string')
+  if(inner.length!==rows.length)return false
+  const lines=[];(function go(n){if(n.tag==='tr')lines.push(n);else kids(n).forEach(go)})(table)
+  const first=lines.indexOf(rows[0]),last=first+rows.length-1,wide=[],side=[]
+  for(let i=0;i<=last;i++)for(const c of kids(lines[i])){
+   const span=c.rowspan||1,stop=i+span-1
+   if(span===1||stop<first)continue
+   if(i>first||stop<last||(i===first&&c[kind]))return false
+   wide.push(c);if(i===first)side.push([kids(lines[i]).indexOf(c),c])
+  }
+  const cells=rows.map(r=>kids(r).filter(c=>!wide.includes(c))),count=Math.max(...cells.map(r=>r.filter(c=>c[kind]).length)),size=cells[0].length/count
+  if(!Number.isInteger(size)||cells.some(r=>r.length!==cells[0].length))return false
+  const units=[]
+  for(const r of cells)for(let i=0;i<r.length;i+=size){
+   const u=r.slice(i,i+size),m=u.filter(c=>c[kind])
+   if(m.length>1||(!m.length&&u.some(c=>str(c).trim()||c.attendance||c.agreement)))return false
+   if(m.length)units.push({id:m[0][kind],cells:u})
+  }
+  const model=units.at(-1),who=all.find(p=>p.id===model.id),label=who.name||who.old
+  const serial=model.cells.map((_,c)=>units.every((u,i)=>str(u.cells[c]).trim()===String(i+1)))
+  const blank=c=>{c.children=[];for(const k of ['attendance','agreement','name'])delete c[k];return c}
+  const next=want.map(p=>{
+   const old=units.find(u=>u.id===p.id);if(old)return old.cells
+   const u=structuredClone(model.cells),nameCell=u.find(c=>!c.attendance&&!c.agreement&&flat(str(c)).includes(flat(label)))
+   u.forEach((c,i)=>{
+    if(c.attendance){c.attendance=p.id;c.name=p.name}
+    else if(c.agreement)c.agreement=p.id
+    else if(c===nameCell)put(c,p.name)
+    else if(units.length<2||str(units.at(-2).cells[i])!==str(model.cells[i]))c.children=[]
+   })
+   if(!nameCell)missing.add(p.name)
+   return u
+  })
+  next.forEach((u,i)=>serial.forEach((yes,c)=>{if(yes)put(u[c],String(i+1))}))
+  while(next.length%count)next.push(structuredClone(model.cells).map(blank))
+  const made=[]
+  for(let i=0;i<next.length;i+=count)made.push({...(rows[i/count]||rows.at(-1)),children:next.slice(i,i+count).flat()})
+  if(wide.some(c=>c.rowspan+made.length-rows.length>50))return false
+  for(const c of wide)c.rowspan+=made.length-rows.length
+  for(const [i,c] of side)made[0].children.splice(i,0,c)
+  body.children.splice(at,end-at+1,...made)
+  return true
+ }
+ return {d:Object.assign(form({tree}),{id:d.id,rev:d.rev,phase:d.phase}),missing:[...missing]}
+}
 function download(name,s){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'application/octet-stream'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)}
 function message(s){$('msg').textContent=s}
 function button(x,text,fn,cls=''){const b=add(x,'button',text,cls);b.onclick=()=>perform(fn);return b}
@@ -129,10 +217,13 @@ function open(d,changed=false){
  let p=add(side,'div')
  if(draft){
  add(p,'h2','협의록 초안')
- add(p,'p','본문을 클릭해 글자를 고치세요. 명단, 서명 ID, 표 구조는 HTML 편집에서 함께 변경하세요.','hint')
- const names=add(p,'p',d.people.join(' · '))
- add(p,'small','배포 전 성명과 서명 대상이 같은지 확인하세요.')
- if(online)button(p,'초안 저장',async()=>{await save();open(doc);message('저장했습니다.')},'fill')
+ add(p,'p','본문을 클릭해 글자를 고치세요. 표 구조는 HTML 편집에서 변경하세요.','hint')
+ const names=add(add(p,'label','서명자 명단 (한 줄에 한 명)'),'textarea')
+ names.id='names';names.spellcheck=false;names.value=d.people.join('\n');names.rows=Math.min(12,Math.max(4,d.people.length+1))
+ names.oninput=()=>{dirty=true}
+ add(p,'small','여기에 적은 이름이 서명표와 참석자의 이름 선택 목록에 그대로 나옵니다.')
+ button(p,'명단 적용',()=>{const note=people(true);message(note||'서명자 '+doc.people.length+'명을 적용했습니다. 직책 칸을 확인하세요.')},'fill')
+ if(online)button(p,'초안 저장',async()=>{people();await save();open(doc);message('저장했습니다.')},'fill')
  else add(p,'p','로컬 편집 모드입니다. HTML 저장으로 작성본을 보관하세요. 공용 서명에는 Apps Script 연결이 필요합니다.','tag')
  }else{
  add(p,'h2','서명 현황 '+d.signed.filter(Boolean).length+' / '+d.people.length)
@@ -157,10 +248,22 @@ function open(d,changed=false){
  button(p,draft?'서명 링크 만들기':'새 링크 발급',async()=>{
  const c=code.value,m=Number(min.value)
  guard(/^\d{4}$/.test(c)&&Number.isInteger(m)&&m>=1&&m<=10080,'4자리 코드와 유효 시간 1~10080분을 입력하세요.')
- if(!confirm(draft?'서명 시작 후 내용이 잠깁니다. 배포할까요?':'이전 링크를 닫고 서명을 유지한 채 재발급할까요?'))return
+ if(draft)people()
+ if(!confirm(draft?'서명자 '+doc.people.length+'명: '+doc.people.join(', ')+'\n\n서명 시작 후 명단과 내용이 잠깁니다. 배포할까요?':'이전 링크를 닫고 서명을 유지한 채 재발급할까요?'))return
  if(draft){await save();open(doc)}
  open((await call('share',{code:c,minutes:m})).d);message('발급 완료 · 초대 코드 '+c+' · 링크와 별도로 전달하세요.')
  },'primary fill')
+}
+function people(redraw){
+ const names=roster($('names').value);let note=''
+ if(names.join('\n')!==doc.people.join('\n')){
+  const r=setPeople(doc,names);Object.assign(doc,r.d);dirty=true
+  if(r.missing.length)note='서명표에서 성명 칸을 찾지 못했습니다: '+r.missing.join(', ')+'. 본문에서 성명을 직접 확인하세요.'
+ }
+ if(redraw)open(doc,dirty)
+ else{paper.replaceChildren(make(doc.tree,doc,true));state()}
+ guard(redraw||!note,note)
+ return note
 }
 async function save(){paper.inert=true;try{const result=await call(doc.id?'save':'create',{data:form(doc)});doc=result.d;dirty=false}finally{paper.inert=false}}
 function pad(parent,title,changed){
