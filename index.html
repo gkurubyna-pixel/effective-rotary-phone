@@ -2,13 +2,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.googleusercontent.com;img-src data:;base-uri 'none';form-action 'none'">
 <title>만두협의 · 협의록</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#193447;background:#eef3f6;font:15px/1.6 'Malgun Gothic',sans-serif;word-break:keep-all}header,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header{background:#103349;color:white;padding:16px 5%;gap:20px}header b{font-size:22px}header span{margin-right:auto;font-size:13px;color:#b8d6dc}button,.btn,select,input,textarea{color:inherit;font:inherit;border:1px solid #cbd9df;border-radius:9px;background:white;padding:10px 13px}button,.btn{font-weight:600;cursor:pointer;color:#183e50}button:hover,.btn:hover{border-color:#009a86}button:disabled{opacity:.45;cursor:default}.primary{background:#097768;color:white;border-color:#097768}main{max-width:1300px;width:94%;margin:24px auto}section.panel,aside>div,dialog{background:white;padding:22px;border:1px solid #dce5ea;border-radius:15px}#gate{max-width:440px;margin:10vh auto}h1,h2,h3,p{margin:0 0 10px}h2{font-size:18px}small,.hint{color:#547080;font-size:14px}input,textarea,select{width:100%;min-width:0;margin:6px 0 12px}#layout{display:grid;grid-template-columns:minmax(0,1fr) 335px;gap:22px;margin-top:20px;align-items:start}aside>div{margin-bottom:15px}aside{min-width:0}#paper{background:white;box-shadow:0 6px 25px #173a4a0c;padding:7%;font-size:15px;color:#162937;overflow-wrap:anywhere;overflow:auto}#paper h1{text-align:center;font-size:25px;margin:10px 0 22px}#paper h2{font-size:17px;margin:20px 0 8px}#paper table{width:100%;border-collapse:collapse;margin:8px 0}#paper td,#paper th{border:1px solid #738796;padding:7px;vertical-align:middle}#paper th{background:#eff4f6}#paper tr,#paper [data-decision]{break-inside:avoid}#paper [data-decision]{border-left:3px solid #048373;padding-left:9px}#paper [data-attendance],#paper [data-agreement]{text-align:center;min-width:80px;height:54px}#paper [data-attendance]:empty:after,#paper [data-agreement]:empty:after{content:'서명';color:#82959c}#paper svg{width:110px;max-width:100%;display:block;margin:auto}#paper [contenteditable]:hover{outline:2px solid #73c9b6;cursor:text}#paper [contenteditable]:focus{outline:2px solid teal}#paper [contenteditable]{white-space:pre-wrap}#msg{background:#fff0da;color:#773b0d;padding:12px;border-radius:10px;position:sticky;top:0;z-index:5;overflow-wrap:anywhere}#msg:empty,[hidden]{display:none!important}nav{margin:12px 0}.fill{width:100%;margin-top:8px}dialog{width:min(92vw,830px);max-height:90vh;color:#183e50}dialog::backdrop{background:#142e4088}textarea{height:50vh;font:14px/1.6 monospace}#names{height:auto;font:inherit;line-height:1.7;resize:vertical}canvas{width:100%;background:#f3f7fa;touch-action:none;border:1px dashed #94aab6;border-radius:10px;margin:10px 0}.item{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid #e0e8ed;overflow-wrap:anywhere}.item span{white-space:pre-line}.item input{width:20px;height:20px;flex:none;margin:2px;accent-color:#087364}summary{cursor:pointer}#state{color:#087364;font-weight:600}.tag{display:inline-block;padding:4px 10px;border-radius:8px;background:#e4f4ee;color:#086858}#list button{white-space:normal;text-align:left}
+*{box-sizing:border-box}body{margin:0;color:#193447;background:#eef3f6;font:15px/1.6 'Malgun Gothic',sans-serif;word-break:keep-all}header,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header{background:#103349;color:white;padding:16px 5%;gap:20px}header b{font-size:22px}header span{margin-right:auto;font-size:13px;color:#b8d6dc}button,.btn,select,input,textarea{color:inherit;font:inherit;border:1px solid #cbd9df;border-radius:9px;background:white;padding:10px 13px}button,.btn{font-weight:600;cursor:pointer;color:#183e50}button:hover,.btn:hover{border-color:#009a86}button:disabled{opacity:.45;cursor:default}.primary{background:#097768;color:white;border-color:#097768}main{max-width:1300px;width:94%;margin:24px auto}section.panel,aside>div,dialog{background:white;padding:22px;border:1px solid #dce5ea;border-radius:15px}#gate{max-width:440px;margin:10vh auto}h1,h2,h3,p{margin:0 0 10px}h2{font-size:18px}small,.hint{color:#547080;font-size:14px}input,textarea,select{width:100%;min-width:0;margin:6px 0 12px}#layout{display:grid;grid-template-columns:minmax(0,1fr) 335px;gap:22px;margin-top:20px;align-items:start}aside>div{margin-bottom:15px}aside{min-width:0}#paper{background:white;box-shadow:0 6px 25px #173a4a0c;padding:7%;font-size:15px;color:#162937;overflow-wrap:anywhere;overflow:auto}#paper h1{text-align:center;font-size:25px;margin:10px 0 22px}#paper h2{font-size:17px;margin:20px 0 8px}#paper table{width:100%;border-collapse:collapse;margin:8px 0}#paper td,#paper th{border:1px solid #738796;padding:7px;vertical-align:middle}#paper th{background:#eff4f6}#paper tr,#paper [data-decision]{break-inside:avoid}#paper [data-decision]{border-left:3px solid #048373;padding-left:9px}#paper [data-attendance],#paper [data-agreement]{text-align:center;min-width:80px;height:54px}#paper [data-attendance]:empty:after,#paper [data-agreement]:empty:after{content:'서명';color:#82959c}#paper td img,#paper div img,#paper span img{width:110px;max-width:100%;display:block;margin:auto}#paper .signed{display:inline-flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 4px}#paper .spot{position:relative;width:110px;line-height:42px;color:#82959c}#paper .spot img{position:absolute;inset:0;margin:auto}#paper [contenteditable]:hover{outline:2px solid #73c9b6;cursor:text}#paper [contenteditable]:focus{outline:2px solid teal}#paper [contenteditable]{white-space:pre-wrap}#msg{background:#fff0da;color:#773b0d;padding:12px;border-radius:10px;position:sticky;top:0;z-index:5;overflow-wrap:anywhere}#msg:empty,[hidden]{display:none!important}nav{margin:12px 0}.fill{width:100%;margin-top:8px}dialog{width:min(92vw,830px);max-height:90vh;color:#183e50}dialog::backdrop{background:#142e4088}textarea{height:50vh;font:14px/1.6 monospace}.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.fields .wide{grid-column:1/-1}.fields textarea{height:auto;font:inherit;resize:vertical}@media(max-width:600px){.fields{grid-template-columns:1fr}}#names{height:auto;font:inherit;line-height:1.7;resize:vertical}canvas{width:100%;background:#f3f7fa;touch-action:none;border:1px dashed #94aab6;border-radius:10px;margin:10px 0}.item{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid #e0e8ed;overflow-wrap:anywhere}.item span{white-space:pre-line}.item input{width:20px;height:20px;flex:none;margin:2px;accent-color:#087364}summary{cursor:pointer}#state{color:#087364;font-weight:600}.tag{display:inline-block;padding:4px 10px;border-radius:8px;background:#e4f4ee;color:#086858}#list button{white-space:normal;text-align:left}
 @media(max-width:900px){#layout{display:block}#paper{padding:18px;font-size:14px}aside{margin-top:15px}header{gap:9px}#paper h1{font-size:21px}}
 @page{size:A4;margin:16mm}@media print{header,#msg,nav,aside,#state,dialog,#gate{display:none!important}body,main,#layout,#paper{display:block;width:100%;max-width:none;margin:0;padding:0;box-shadow:none;overflow:visible;background:white}#paper{font-size:11pt}#paper h2{break-after:avoid}#paper [data-decision]{border:0;padding:0}*{print-color-adjust:exact}}
 </style></head><body>
 <header><b>만두협의</b><span id="mode">협의록 작성과 전자서명</span><button id="config" hidden>구글 시트 연결 설정</button><button id="logout" hidden>나가기</button></header>
-<main><div id="msg" role="alert"></div><section id="gate" class="panel" hidden><form id="login"><h1 id="loginTitle">관리자 로그인</h1><p id="desc"></p><input id="pw" type="password" required aria-label="접속 코드"><button class="primary fill">열기</button><p class="hint">4회 연속 오류 시 해당 접속이 잠깁니다.</p></form></section>
-<div id="work" hidden><nav id="tools"><button id="upload" class="primary">협의록 HTML 불러오기</button><input hidden type="file" id="file" accept=".html,.htm"><button id="source">HTML 편집</button><button id="exportDoc">양식 HTML 저장</button><button id="guide">AI 작성 지시서</button><button id="example">예시 열기</button><button id="archive">보관함</button><button id="print">인쇄 / PDF</button></nav>
+<main><div id="msg" role="alert"></div><section id="gate" class="panel" hidden><form id="login"><h1 id="loginTitle">관리자 로그인</h1><p id="desc"></p><input id="pw" type="password" required aria-label="관리자 비밀번호"><button class="primary fill">열기</button><p class="hint">4회 연속 오류 시 해당 접속이 잠깁니다.</p></form></section>
+<div id="work" hidden><nav id="tools"><button id="create" class="primary">새로 만들기</button><button id="archive" class="primary">불러오기</button><input hidden type="file" id="file" accept=".html,.htm"><button id="source">HTML 편집</button><button id="exportDoc">양식 HTML 저장</button><button id="guide">AI 작성 지시서</button><button id="example">예시 열기</button><button id="print">인쇄 / PDF</button></nav>
 <div id="state"></div><div id="layout"><div id="paper"></div><aside id="sidebar"></aside></div></div></main>
 <dialog id="modal"><div class="line"><h2 id="caption"></h2><button id="close" style="margin-left:auto">닫기</button></div><div id="list"></div><textarea id="text" aria-label="문서 편집" spellcheck="false"></textarea><nav id="actions"></nav><p id="issue"></p></dialog>
 <script>
@@ -41,13 +41,19 @@ function form(p){
  return {title,people,ids,decisions,tree:p.tree}
 }
 const $=id=>document.getElementById(id),paper=$('paper'),side=$('sidebar'),dlg=$('modal')
-const join=location.hash.split('/'),guest=join[0]==='#join',online=/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(URL_GAS)
+const link=/^\?join=([\w-]+)\.([\w-]+)/.exec(location.search),join=link?['#join',link[1],link[2]]:location.hash.split('/'),guest=join[0]==='#join',online=/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(URL_GAS)
+// 구형 휴대폰 웹뷰에는 dialog 기능이 없으므로 대신 처리
+if(!dlg.showModal){dlg.showModal=()=>{dlg.open=true;dlg.hidden=false};dlg.close=()=>{dlg.open=false;dlg.hidden=true};dlg.style.cssText='position:fixed;inset:5vh 0 auto;margin:auto;z-index:9;overflow:auto';dlg.close()}
+// 새로고침해도 로그인과 보던 문서를 유지(이 탭에서만, 탭을 닫거나 나가기를 누르면 지워짐)
+const slot='mandu:'+location.pathname
+function kept(){try{return JSON.parse(sessionStorage.getItem(slot))||{}}catch{return {}}}
+function keep(v){try{v?sessionStorage.setItem(slot,JSON.stringify({...kept(),...v})):sessionStorage.removeItem(slot)}catch{}}
 let token='',ticket='',doc=null,dirty=false,busy=false
 const tags='h1 h2 h3 h4 p div section article br strong b em i u span hr ol ul li table thead tbody tfoot tr th td caption'.split(' ')
 const allowed={'text-align':/^(left|center|right|justify)$/,'font-weight':/^(normal|bold|[1-9]00)$/,'font-size':/^(1\d|2\d|3[0-2])px$/,'line-height':/^(1(\.\d+)?|2(\.[0-5])?)$/,width:/^([1-9]\d?|100)%$/,color:/^#[0-9a-f]{6}$/i,'background-color':/^#[0-9a-f]{6}$/i,'break-before':/^page$/}
 function add(parent,t,text='',cls=''){const x=document.createElement(t);x.textContent=text;x.className=cls;parent.append(x);return x}
 function guard(test,msg){if(!test)throw Error(msg)}
-function styles(v){return (v||'').split(';').map(pair=>pair.split(':').map(s=>s.trim())).filter(p=>p.length===2&&Object.hasOwn(allowed,p[0])&&allowed[p[0]].test(p[1])).map(p=>p.join(':')).join(';')}
+function styles(v){return (v||'').split(';').map(pair=>pair.split(':').map(s=>s.trim())).filter(p=>p.length===2&&Object.prototype.hasOwnProperty.call(allowed,p[0])&&allowed[p[0]].test(p[1])).map(p=>p.join(':')).join(';')}
 function parse(html){
  guard(html.length<600000,'600,000자 미만의 HTML을 사용하세요.')
  const t=document.createElement('template');t.innerHTML=html
@@ -85,8 +91,8 @@ function make(n,d,edit=false,plain=false){
  if(n.attendance||n.agreement){
  const i=d.ids.indexOf(n.attendance||n.agreement),lines=d[n.attendance?'ink':'approval']?.[i]
  if(!plain){
- if(lines){const canvas=document.createElement('canvas');canvas.width=960;canvas.height=360;stroke(canvas.getContext('2d'),lines);const img=add(x,'img');img.src=canvas.toDataURL();img.style.cssText='width:110px;max-width:100%;display:block;margin:auto';img.alt='서명'}
- else if(d.signed?.[i])x.textContent='완료'
+ if(lines){const canvas=document.createElement('canvas');canvas.width=960;canvas.height=360;stroke(canvas.getContext('2d'),lines);let spot=x;if(n.attendance){const row=add(x,'span','','signed');add(row,'span',n.name);spot=add(row,'span','(서명)','spot')};const img=add(spot,'img');img.src=canvas.toDataURL();img.alt='서명'}
+ else if(d.signed?.[i])x.textContent=n.attendance?n.name+' (서명 완료)':'완료'
  else if(n.attendance){x.title=n.name; x.textContent=n.name+' (서명)'}
  }
  }else if(edit&&n.children.every(c=>typeof c==='string'||c.tag==='br')&&!['hr','br','table','tr','tbody','thead','tfoot','ul','ol'].includes(n.tag)){
@@ -109,7 +115,8 @@ function roster(text){
  return names
 }
 function setPeople(d,names){
- const tree=structuredClone(d.tree),kids=n=>n.children.filter(c=>typeof c!=='string'),isCell=n=>n.tag==='td'||n.tag==='th'
+ const copy=v=>JSON.parse(JSON.stringify(v))
+ const tree=copy(d.tree),kids=n=>n.children.filter(c=>typeof c!=='string'),isCell=n=>n.tag==='td'||n.tag==='th'
  const str=n=>typeof n==='string'?n:n.children.map(str).join(''),flat=s=>s.replace(/\s/g,''),missing=new Set()
  const rest=names.filter(n=>!d.people.includes(n)),used=new Set(d.ids)
  const all=d.ids.map((id,i)=>({id,old:d.people[i],name:names.includes(d.people[i])?d.people[i]:rest.shift()}))
@@ -142,7 +149,7 @@ function setPeople(d,names){
   if(found.some(s=>!isCell(s.n)||s.up[0].tag!=='tr'))return false
   const rows=[...new Set(found.map(s=>s.up[0]))],body=found[0].up[1],table=found[0].up.find(x=>x.tag==='table')
   if(found.some(s=>s.up[1]!==body))return false
-  const at=body.children.indexOf(rows[0]),end=body.children.indexOf(rows.at(-1)),inner=body.children.slice(at,end+1).filter(c=>typeof c!=='string')
+  const at=body.children.indexOf(rows[0]),end=body.children.indexOf(rows[rows.length-1]),inner=body.children.slice(at,end+1).filter(c=>typeof c!=='string')
   if(inner.length!==rows.length)return false
   const lines=[];(function go(n){if(n.tag==='tr')lines.push(n);else kids(n).forEach(go)})(table)
   const first=lines.indexOf(rows[0]),last=first+rows.length-1,wide=[],side=[]
@@ -160,25 +167,25 @@ function setPeople(d,names){
    if(m.length>1||(!m.length&&u.some(c=>str(c).trim()||c.attendance||c.agreement)))return false
    if(m.length)units.push({id:m[0][kind],cells:u})
   }
-  const model=units.at(-1),who=all.find(p=>p.id===model.id),label=who.name||who.old
+  const model=units[units.length-1],who=all.find(p=>p.id===model.id),label=who.name||who.old
   const serial=model.cells.map((_,c)=>units.every((u,i)=>str(u.cells[c]).trim()===String(i+1)))
   const blank=c=>{c.children=[];for(const k of ['attendance','agreement','name'])delete c[k];return c}
   const next=want.map(p=>{
    const old=units.find(u=>u.id===p.id);if(old)return old.cells
-   const u=structuredClone(model.cells),nameCell=u.find(c=>!c.attendance&&!c.agreement&&flat(str(c)).includes(flat(label)))
+   const u=copy(model.cells),nameCell=u.find(c=>!c.attendance&&!c.agreement&&flat(str(c)).includes(flat(label)))
    u.forEach((c,i)=>{
     if(c.attendance){c.attendance=p.id;c.name=p.name}
     else if(c.agreement)c.agreement=p.id
     else if(c===nameCell)put(c,p.name)
-    else if(units.length<2||str(units.at(-2).cells[i])!==str(model.cells[i]))c.children=[]
+    else if(units.length<2||str(units[units.length-2].cells[i])!==str(model.cells[i]))c.children=[]
    })
    if(!nameCell)missing.add(p.name)
    return u
   })
   next.forEach((u,i)=>serial.forEach((yes,c)=>{if(yes)put(u[c],String(i+1))}))
-  while(next.length%count)next.push(structuredClone(model.cells).map(blank))
+  while(next.length%count)next.push(copy(model.cells).map(blank))
   const made=[]
-  for(let i=0;i<next.length;i+=count)made.push({...(rows[i/count]||rows.at(-1)),children:next.slice(i,i+count).flat()})
+  for(let i=0;i<next.length;i+=count)made.push({...(rows[i/count]||rows[rows.length-1]),children:next.slice(i,i+count).flat()})
   if(wide.some(c=>c.rowspan+made.length-rows.length>50))return false
   for(const c of wide)c.rowspan+=made.length-rows.length
   for(const [i,c] of side)made[0].children.splice(i,0,c)
@@ -188,6 +195,8 @@ function setPeople(d,names){
  return {d:Object.assign(form({tree}),{id:d.id,rev:d.rev,phase:d.phase}),missing:[...missing]}
 }
 function download(name,s){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'application/octet-stream'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)}
+// 초대 코드 입력은 쓰지 않음. 서버(Code.gs)가 요구하는 값은 문서 ID에서 자동으로 만들어 보냄
+function pin(id){return String(parseInt(String(id).slice(0,8),16)%10000||0).padStart(4,'0')}
 function message(s){$('msg').textContent=s}
 function button(x,text,fn,cls=''){const b=add(x,'button',text,cls);b.onclick=()=>perform(fn);return b}
 async function perform(fn){if(busy)return;busy=true;message('');try{await fn()}catch(e){(dlg.open?$('issue'):$('msg')).textContent=e.message}finally{busy=false}}
@@ -209,7 +218,7 @@ function modal(title,text){
 function state(){$('state').textContent=doc.people.length+'명 · 결정 사항 '+doc.decisions.length+'건 · '+(doc.phase==='done'?'서명 완료':doc.phase==='collect'?'서명 진행 중':dirty?'저장 전 초안':'초안')}
 function leave(){return !dirty||confirm('지금 편집 중인 초안을 닫을까요?')}
 function open(d,changed=false){
- doc=d;dirty=changed;dlg.close();$('work').hidden=false;$('gate').hidden=true;$('tools').hidden=guest;$('archive').hidden=!online
+ doc=d;dirty=changed;dlg.close();if(online&&!guest)keep({token,id:d.id||'',draft:null});$('work').hidden=false;$('gate').hidden=true;$('tools').hidden=guest
  const draft=!d.phase||d.phase==='draft'
  $('source').hidden=!draft
  state();paper.replaceChildren(make(d.tree,d,draft&&!guest));side.replaceChildren()
@@ -236,22 +245,23 @@ function open(d,changed=false){
  if(d.key&&d.until>Date.now()&&!d.blocked){
  const box=add(side,'div');add(box,'h2','공용 링크')
  add(box,'p',new Date(d.until).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+'까지 (한국 시간)')
- const url=add(box,'input');url.readOnly=true;url.value=location.href.split('#')[0]+'#join/'+d.id+'/'+d.key
- button(box,'링크 복사',async()=>{try{await navigator.clipboard.writeText(url.value);message('링크를 복사했습니다. 초대 코드는 별도로 전달하세요.')}catch{url.select();message('선택된 주소를 복사하세요.')}})
+ const url=add(box,'input');url.readOnly=true;url.value=location.href.split(/[?#]/)[0]+'?join='+d.id+'.'+d.key
+ const local=!/^https?:$/.test(location.protocol)||/^(localhost|127\.|\[)/.test(location.hostname)
+ if(local){url.value='';url.placeholder='홈페이지 주소에서 다시 열어 주세요';add(box,'p','지금은 내 컴퓨터에 있는 파일을 연 상태라, 여기서 만든 링크는 다른 사람의 휴대전화에서 열리지 않습니다. index.html을 홈페이지에 올리고 그 주소로 접속해 보관함에서 이 문서를 여세요.','tag')}
+ else button(box,'링크 복사',async()=>{try{await navigator.clipboard.writeText(url.value);message('링크를 복사했습니다. 서명자에게 보내세요.')}catch{url.select();message('선택된 주소를 복사하세요.')}})
  button(box,'링크 닫기',async()=>open((await call('stop')).d))
  }
  if(d.phase==='done')return
  p=add(side,'div');add(p,'h2','서명 요청')
- if(d.blocked)add(p,'p','링크가 잠겼습니다. 새 코드로 재발급하세요.')
- const code=add(add(p,'label','초대 코드 4자리'),'input');code.maxLength=4;code.inputMode='numeric';code.placeholder='숫자 4자리 직접 지정'
+ if(d.blocked)add(p,'p','링크가 잠겼습니다. 새 링크를 발급하세요.')
  const min=add(add(p,'label','유효 시간 (분)'),'input');min.type='number';min.value=60
  button(p,draft?'서명 링크 만들기':'새 링크 발급',async()=>{
- const c=code.value,m=Number(min.value)
- guard(/^\d{4}$/.test(c)&&Number.isInteger(m)&&m>=1&&m<=10080,'4자리 코드와 유효 시간 1~10080분을 입력하세요.')
- if(draft)people()
+ const m=Number(min.value)
+ guard(Number.isInteger(m)&&m>=1&&m<=10080,'유효 시간을 1~10080분으로 입력하세요.')
+ if(draft){people();guard(!doc.decisions.some(t=>t.includes(todo)),'결정 사항을 본문에 입력한 뒤 서명 링크를 만드세요.')}
  if(!confirm(draft?'서명자 '+doc.people.length+'명: '+doc.people.join(', ')+'\n\n서명 시작 후 명단과 내용이 잠깁니다. 배포할까요?':'이전 링크를 닫고 서명을 유지한 채 재발급할까요?'))return
  if(draft){await save();open(doc)}
- open((await call('share',{code:c,minutes:m})).d);message('발급 완료 · 초대 코드 '+c+' · 링크와 별도로 전달하세요.')
+ open((await call('share',{code:pin(doc.id),minutes:m})).d);message('링크를 만들었습니다. 링크 복사를 눌러 서명자에게 보내세요.')
  },'primary fill')
 }
 function people(redraw){
@@ -272,7 +282,7 @@ function pad(parent,title,changed){
  const g=c.getContext('2d'),lines=[];let pointer=null
  const point=e=>{let r=c.getBoundingClientRect();return [Math.round(Math.min(960,Math.max(0,(e.clientX-r.left)*960/r.width))),Math.round(Math.min(360,Math.max(0,(e.clientY-r.top)*360/r.height)))]}
  c.onpointerdown=e=>{if(pointer!==null||busy)return;c.setPointerCapture(e.pointerId);pointer=e.pointerId;lines.push([point(e)]);stroke(g,lines)}
- c.onpointermove=e=>{if(e.pointerId!==pointer)return;lines.at(-1).push(point(e));stroke(g,lines)}
+ c.onpointermove=e=>{if(e.pointerId!==pointer)return;lines[lines.length-1].push(point(e));stroke(g,lines)}
  c.onlostpointercapture=()=>{pointer=null;changed()}
  function clear(){lines.length=0;stroke(g,lines)}
  button(box,'다시 쓰기',()=>{clear();changed()})
@@ -307,22 +317,66 @@ function invite(d){
  }
 }
 $('file').onchange=e=>perform(async()=>{const f=e.target.files[0];e.target.value='';if(!f)return;guard(f.size<1500000,'1.5MB 미만 파일을 선택하세요.');const data=parse(new TextDecoder('utf-8',{fatal:true}).decode(await f.arrayBuffer()));if(leave())open(data,true)})
-$('upload').onclick=()=>$('file').click()
+// 새로 만들기: 입력한 항목으로 서명란이 갖춰진 협의록을 만든다
+const todo='(결정 사항 입력)'
+function compose(v){
+ const el=(tag,children,more)=>({tag,children:[].concat(children),style:'',...more}),mid={style:'text-align:center'}
+ const rows=s=>s.split('\n').map(t=>t.trim()).filter(Boolean)
+ const number=(s,mark)=>rows(s).map((t,i)=>/^(\d+|[가-하])[.)]/.test(t)?t:mark(i)+'. '+t),num=i=>i+1,han=i=>'가나다라마바사아자차카타파하'[i]||String(i+1)
+ const who=rows(v.people).map(t=>t.split(/[\t\/,]/).map(s=>s.trim()))
+ const names=roster(who.map(w=>w[0]).join('\n'))
+ guard(names.length===who.length,'참석자 이름이 빠진 줄이 있습니다.')
+ guard(v.title.trim(),'협의록 제목을 입력하세요.')
+ let when=''
+ if(v.when){const t=new Date(v.when),z=n=>String(n).padStart(2,'0');when=t.getFullYear()+'. '+(t.getMonth()+1)+'. '+t.getDate()+'.('+'일월화수목금토'[t.getDay()]+') '+z(t.getHours())+':'+z(t.getMinutes())}
+ const th=(t,w)=>el('th',t,w&&{style:'width:'+w+'%'}),td=(t,more)=>el('td',t,more),list=(s,mark)=>{const a=number(s,mark);return a.length?a.map(t=>el('p',t)):[el('p','')]}
+ const decisions=number(v.decisions,num),pairs=[]
+ for(let i=0;i<names.length;i+=2)pairs.push(el('tr',[0,1].flatMap(k=>names[i+k]?[th(names[i+k],20),td([],{agreement:'p'+(i+k+1),style:'width:30%'})]:names.length>1?[th('',20),td([],{style:'width:30%'})]:[])))
+ return form({tree:el('article',[
+  el('h1',v.title.trim()),...(v.org.trim()?[el('p',v.org.trim(),{style:'text-align:right'})]:[]),
+  el('table',el('tbody',[el('tr',[th('회의주관부서',20),td(v.dept.trim(),{style:'width:30%'}),th('회의장소',20),td(v.place.trim(),{style:'width:30%'})]),el('tr',[th('회의개최일시'),td(when,{colspan:3})])])),
+  el('h2','참석 여부 확인 서명'),
+  el('table',el('tbody',[el('tr',[th('연번',15),th('직책',20),th('성명',25),th('서명',40)]),...names.map((n,i)=>el('tr',[td(String(i+1),mid),td(who[i][1]||'',mid),td(n,mid),td([],{attendance:'p'+(i+1),name:n})]))])),
+  el('h2','상정안건'),...list(v.agenda,num),el('h2','협의 내용'),...list(v.talk,han),
+  el('h2','결정 사항'),...(decisions.length?decisions:['1. '+todo]).map((t,i)=>el('p',t,{decision:'d'+(i+1)})),
+  el('h2','결정 사항 내용 동의 서명'),el('table',el('tbody',pairs)),...(v.note.trim()?[el('p','비고　'+v.note.trim())]:[])
+ ])})
+}
+$('create').onclick=()=>{
+ modal('협의록 새로 만들기')
+ const box=add($('list'),'div','','fields'),f={}
+ const field=(key,label,tag='input',hint='',wide=false)=>{const x=add(add(box,'label',label,wide?'wide':''),tag);x.placeholder=hint;if(tag==='textarea')x.rows=key==='people'?5:3;f[key]=x;return x}
+ field('title','제목 (필수)','input','2026학년도 제1회 교육과정위원회 협의록',true).maxLength=90
+ field('org','기관명');field('dept','회의주관부서');field('when','회의개최일시').type='datetime-local';field('place','회의장소')
+ field('people','참석자 (필수) · 한 줄에 한 명, 이름 / 직책','textarea','홍길동 / 위원장\n김철수 / 교사',true)
+ field('agenda','상정안건 · 한 줄에 한 건, 번호는 자동','textarea','',true);field('talk','협의 내용 · 한 줄에 한 항목, 번호는 자동','textarea','',true)
+ field('decisions','결정 사항 · 한 줄에 한 건, 비워 두고 나중에 본문에서 입력해도 됩니다','textarea','',true);field('note','비고',undefined,'',true)
+ button($('actions'),'협의록 만들기',()=>{const d=compose(Object.fromEntries(Object.entries(f).map(([k,x])=>[k,x.value])));if(!leave())return;open(d,true);message('새 협의록을 만들었습니다. 본문을 눌러 고친 뒤 초안 저장을 누르세요.')},'primary')
+ f.title.focus()
+}
 $('source').onclick=()=>{modal('협의록 HTML 편집',exportHtml());button($('actions'),'변경 적용',()=>open(Object.assign(parse($('text').value),{id:doc.id,rev:doc.rev,phase:doc.phase}),true),'primary')}
 $('exportDoc').onclick=()=>perform(()=>{form(doc);download(doc.title+'_양식.html',exportHtml())})
 $('guide').onclick=()=>{modal('AI 작성 지시서',guide);button($('actions'),'MD 다운로드',()=>download('만두협의_작성지시서.md',guide));button($('actions'),'복사',async()=>{try{await navigator.clipboard.writeText(guide);$('issue').textContent='복사했습니다.'}catch{$('text').select();$('issue').textContent='선택된 내용을 복사하세요.'}})}
 $('example').onclick=()=>{if(leave())open(parse(sample))}
 $('close').onclick=()=>dlg.close()
 $('print').onclick=()=>window.print()
-$('archive').onclick=()=>perform(async()=>{const r=await call('list');modal('협의록 보관함');if(!r.items.length)add($('list'),'p','저장된 문서가 없습니다.')
- r.items.forEach(v=>button($('list'),v.title+' · '+({draft:'초안',done:'완료',collect:'서명 중'})[v.phase],async()=>{if(leave())open((await call('open',{id:v.id})).d)},'fill'))})
-$('logout').onclick=()=>{if(leave()){dirty=false;location.reload()}}
+$('archive').onclick=()=>perform(shelf)
+async function shelf(quiet){const r=online?await call('list'):{items:[]};if(quiet===true&&!r.items.length)return;modal('협의록 불러오기 (보관함)');button($('actions'),'HTML 파일에서 불러오기',()=>$('file').click());if(!r.items.length)add($('list'),'p','저장된 문서가 없습니다.')
+ r.items.forEach(v=>button($('list'),v.title+' · '+({draft:'초안',done:'완료',collect:'서명 중'})[v.phase],async()=>{if(leave())open((await call('open',{id:v.id})).d)},'fill'))}
+$('logout').onclick=()=>{if(leave()){dirty=false;keep(null);location.reload()}}
 $('login').onsubmit=e=>{e.preventDefault();perform(async()=>{
  const pw=$('pw').value;$('pw').value=''
- if(guest){const r=await call('view',{id:join[1],key:join[2],code:pw});ticket=r.ticket;open(r.d)}
- else{const r=await call('auth',{password:pw});token=r.token;open(parse(sample))}
- $('logout').hidden=false
+ const r=await call('auth',{password:pw});token=r.token;$('logout').hidden=false
+ if(!await restore()){open(parse(sample));await shelf(true)}
 })}
+// 이어서 열기: 저장 전 초안이 있으면 초안을, 없으면 보던 문서를 서버에서 다시 읽음
+async function restore(){
+ const {draft,id}=kept()
+ if(draft)try{const d=Object.assign(form({tree:draft.tree}),{id:draft.id,rev:draft.rev,phase:draft.phase});open(d,true);if(draft.names)$('names').value=draft.names;message('저장하지 않은 초안을 다시 열었습니다. 초안 저장을 눌러 보관하세요.');return true}catch{}
+ if(!id)return false
+ try{open((await call('open',{id})).d);return true}catch(e){if(e.message.includes('관리자'))throw e;return false}
+}
+window.addEventListener('pagehide',()=>{if(online&&!guest&&dirty&&doc)keep({draft:{tree:doc.tree,id:doc.id,rev:doc.rev,phase:doc.phase,names:$('names')?.value}})})
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}})
 window.addEventListener('hashchange',()=>location.reload())
 $('config').hidden=online
@@ -345,10 +399,16 @@ $('config').onclick=()=>{
  },'primary')
 }
 if(online){
- $('gate').hidden=false
- $('loginTitle').textContent=guest?'협의록 초대 코드':'관리자 로그인'
- $('desc').textContent=guest?'전달받은 네 자리 코드를 입력하세요.':'협의록을 작성하려면 관리자 비밀번호를 입력하세요.'
- if(guest){$('pw').inputMode='numeric';$('pw').pattern='[0-9]{4}';$('pw').maxLength=4}
+ if(guest&&/KAKAOTALK/i.test(navigator.userAgent)){const b=document.createElement('button');b.textContent='화면이 안 나오면 다른 브라우저로 열기';b.className='fill';b.style.marginBottom='12px';b.onclick=()=>{location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(location.href)};$('msg').after(b)}
+ if(guest)perform(async()=>{
+  try{const r=await call('view',{id:join[1],key:join[2],code:pin(join[1])});ticket=r.ticket;open(r.d)}
+  catch(e){$('gate').hidden=true;throw e.message.includes('초대 코드')?Error('사용할 수 없는 링크입니다. 관리자에게 새 링크를 요청하세요.'):e}
+ })
+ else if(Number(String(kept().token).split('.')[0])>Date.now())perform(async()=>{
+  token=kept().token
+  try{if(!await restore())open(parse(sample));$('logout').hidden=false}catch(e){token='';keep({token:''});$('gate').hidden=false;throw e}
+ })
+ else{$('gate').hidden=false;$('desc').textContent='협의록을 작성하려면 관리자 비밀번호를 입력하세요.'}
 }else if(guest)message('서버 연결 설정을 확인하세요.')
 else{$('mode').textContent='로컬 편집 모드';open(parse(sample))}
 
